@@ -1,22 +1,21 @@
 # Google dork cheatsheet
 
 ## Search filters
-
 | Filter          | Description                                        | Example                              |
 | :-------------- |:---------------------------------------------------| :------------------------------------|
-| allintext      | Searches for occurrences of all the keywords given. | `allintext:"Log in"` |
-| intext      | Searches for the occurrences of keywords all at once or one at a time. | `allintext:"Log in"` |
-| inurl      | Searches for a URL matching one of the keywords. | `allintext:"Log in"` |
-| allinurl      | Searches for a URL matching all the keywords in the query. | `allintext:"Log in"` |
-| intitle      | Searches for occurrences of keywords in title all or one. | `allintext:"Log in"` |
-| allintitle      | Searches for occurrences of keywords all at a time. | `allintext:"Log in"` |
-| site      | Specifically searches that particular site and lists all the results for that site. | `allintext:"Log in"` |
-| filetype      | Searches for a particular filetype mentioned in the query. | `allintext:"Log in"` |
-| link      | Searches for external links to pages. | `allintext:"Log in"` |
-| numrange      | Used to locate specific numbers in your searches. | `allintext:"Log in"` |
-| daterange      | Used to search within a particular date range. | `allintext:"Log in"` |
-| allinanchor (and also inanchor)      | This shows sites which have the keyterms in links pointing to them, in order of the most links. | `allintext:"Log in"` |
-| allinpostauthor (and also inpostauthor)      | Exclusive to blog search, this one picks out blog posts that are written by specific individuals. | `allintext:"Log in"` |
+| allintext      | Searches for occurrences of all the keywords given. | `allintext:"keyword"` |
+| intext      | Searches for the occurrences of keywords all at once or one at a time. | `intext:"keyword"` |
+| inurl      | Searches for a URL matching one of the keywords. | `inurl:"keyword"` |
+| allinurl      | Searches for a URL matching all the keywords in the query. | `allinurl:"keyword"` |
+| intitle      | Searches for occurrences of keywords in title all or one. | `intitle:"keyword"` |
+| allintitle      | Searches for occurrences of keywords all at a time. | `allintitle:"keyword"` |
+| site      | Specifically searches that particular site and lists all the results for that site. | `site:"keyword"` |
+| filetype      | Searches for a particular filetype mentioned in the query. | `filetype:"keyword"` |
+| link      | Searches for external links to pages. | `link:"keyword"` |
+| numrange      | Used to locate specific numbers in your searches. | `numrange:"keyword"` |
+| before/after      | Used to search within a particular date range. | `filetype:pdf & (before:2000-01-01 after:2001-01-01)` |
+| allinanchor (and also inanchor)      | This shows sites which have the keyterms in links pointing to them, in order of the most links. | `allinanchor:"keyword"` |
+| allinpostauthor (and also inpostauthor)      | Exclusive to blog search, this one picks out blog posts that are written by specific individuals. | `allinpostauthor:"keyword"` |
 
 ## Example
 
