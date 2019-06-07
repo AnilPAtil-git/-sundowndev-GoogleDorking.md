@@ -2,8 +2,8 @@
 
 ## Search filters
 
-| Filter        | Description           | Example  |
-| ------------- |:-------------:| -----:|
+| Filter          | Description                                        | Example                              |
+| :-------------- |:---------------------------------------------------| :------------------------------------|
 | allintext      | Searches for occurrences of all the keywords given. | `allintext:"Log in"` |
 | intext      | Searches for the occurrences of keywords all at once or one at a time. | `allintext:"Log in"` |
 | inurl      | Searches for a URL matching one of the keywords. | `allintext:"Log in"` |
