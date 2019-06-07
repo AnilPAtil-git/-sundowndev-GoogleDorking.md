@@ -16,8 +16,7 @@
 | numrange      | Used to locate specific numbers in your searches. | `allintext:"Log in"` |
 | daterange      | Used to search within a particular date range. | `allintext:"Log in"` |
 | allinanchor (and also inanchor)      | This shows sites which have the keyterms in links pointing to them, in order of the most links. | `allintext:"Log in"` |
-| allinpostauthor (and also inpostauthor)      | Exclusive to blog search, this one picks out blog posts that are written by specific individuals.
-Putting an asterisk in a search tells Google ‘I don’t know what goes  here’. Basically, it’s really good for finding half remembered song  lyrics or names of things. | `allintext:"Log in"` |
+| allinpostauthor (and also inpostauthor)      | Exclusive to blog search, this one picks out blog posts that are written by specific individuals. | `allintext:"Log in"` |
 
 ## Example
 
@@ -54,7 +53,7 @@ site:facebook.com & site:twitter.com
 (site:facebook.com | site:twitter.com) & intext:”login”
 ```
 
-#### Excluding results
+#### Exclude results
 
 ```
 site:facebook.* -site:facebook.com
@@ -66,4 +65,12 @@ Adding a tilde to a search word tells Google that you want it to bring back syn
 
 ```
 ~set
+```
+
+#### match all (*)
+
+Putting an asterisk in a search tells Google ‘I don’t know what goes  here’. Basically, it’s really good for finding half remembered song  lyrics or names of things.
+
+```
+site:*.com
 ```
