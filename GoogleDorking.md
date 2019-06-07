@@ -64,7 +64,7 @@ site:facebook.com & site:twitter.com
 (site:facebook.com | site:twitter.com) (intext:"login")
 ```
 
-#### Order by occurence
+#### Include results
 
 This will order results by the number of occurrence of the keyword.
 
